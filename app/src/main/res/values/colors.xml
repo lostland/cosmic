@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="space_black">#050816</color>
+    <color name="space_blue">#0B1E4A</color>
+    <color name="aurora">#43FFD3</color>
+    <color name="coin_gold">#FFD54F</color>
+    <color name="text_primary">#F4F7FF</color>
+</resources>

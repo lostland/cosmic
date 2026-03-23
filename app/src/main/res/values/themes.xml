@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.CosmicBreaker" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:statusBarColor">@color/space_black</item>
+        <item name="android:navigationBarColor">@color/space_black</item>
+        <item name="colorPrimary">@color/aurora</item>
+        <item name="colorSecondary">@color/coin_gold</item>
+        <item name="android:windowBackground">@color/space_black</item>
+    </style>
+</resources>
